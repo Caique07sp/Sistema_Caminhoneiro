@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeria Completa</title>
+  <style>
+    :root {
+      --primary-dark: #1A2E44;
+      --primary-blue: #2F587D;
+      --accent-gold: #FFC107;
+      --accent-orange: #FF8F00;
+      --text-dark: #2C3E50;
+      --text-light: #7F8C8D;
+      --bg-light: #F8F9FA;
+      --white: #FFFFFF;
+      --shadow-light: rgba(0, 0, 0, 0.08);
+      --shadow-medium: rgba(0, 0, 0, 0.15);
+      --shadow-strong: rgba(0, 0, 0, 0.25);
+      --gradient-hero: linear-gradient(135deg, rgba(26, 46, 68, 0.8), rgba(47, 88, 125, 0.8));
+      --gradient-testimonial: linear-gradient(to right, #2F587D, #1A2E44);
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: var(--bg-light);
+      color: var(--text-dark);
+    }
+
+    header {
+      background: var(--gradient-hero);
+      color: var(--white);
+      padding: 2rem;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    .gallery-container {
+      max-width: 1200px;
+      margin: 3rem auto;
+      padding: 0 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+    }
+
+    .gallery-item {
+      overflow: hidden;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px var(--shadow-light);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.1);
+    }
+
+    footer {
+      background: var(--primary-dark);
+      color: var(--white);
+      text-align: center;
+      padding: 1rem;
+      margin-top: 3rem;
+    }
+
+    a.voltar {
+      display: inline-block;
+      margin-top: 1rem;
+      background-color: var(--accent-orange);
+      color: var(--white);
+      padding: 10px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+    }
+
+    a.voltar:hover {
+      background-color: var(--accent-gold);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Galeria Completa</h1>
+    <p>Veja todos os momentos incríveis na estrada</p>
+  </header>
+
+  <main class="gallery-container">
+    <div class="gallery-item"><img src="imagem/Galeria.jpg" alt="Caminhão moderno"></div>
+    <div class="gallery-item"><img src="imagem/Galeria1.jpg" alt="Caminhão urbano"></div>
+    <div class="gallery-item"><img src="imagem/Galeria2.jpg" alt="Paisagem montanhosa"></div>
+    <div class="gallery-item"><img src="imagem/Galeria3.jpg" alt="Caminhão na chuva"></div>
+    <div class="gallery-item"><img src="imagem/Galeria4.jpg" alt="Detalhe da roda"></div>
+    <div class="gallery-item"><img src="imagem/Galeria5.jpg" alt="Cabine limpa"></div>
+    <div class="gallery-item"><img src="imagem/Galeria6.jpg" alt="Caminhão moderno"></div>
+    <div class="gallery-item"><img src="imagem/Galeria7.jpg" alt="Caminhão urbano"></div>
+    <div class="gallery-item"><img src="imagem/Galeria8.jpg" alt="Paisagem montanhosa"></div>
+    <div class="gallery-item"><img src="imagem/Galeria9.jpg" alt="Caminhão na chuva"></div>
+    <div class="gallery-item"><img src="imagem/Galeria10.jpg" alt="Detalhe da roda"></div>
+    <div class="gallery-item"><img src="imagem/Galeria11.jpg" alt="Cabine limpa"></div>
+    <div class="gallery-item"><img src="imagem/Galeria12.jpg" alt="Caminhão moderno"></div>
+    <div class="gallery-item"><img src="imagem/Galeria13.jpg" alt="Caminhão urbano"></div>
+    <div class="gallery-item"><img src="imagem/Galeria14.jpg" alt="Paisagem montanhosa"></div>
+    <div class="gallery-item"><img src="imagem/Galeria15.jpg" alt="Caminhão na chuva"></div>
+    <div class="gallery-item"><img src="imagem/Galeria16.jpg" alt="Detalhe da roda"></div>
+    <div class="gallery-item"><img src="imagem/Galeria17.jpg" alt="Cabine limpa"></div>
+    <div class="gallery-item"><img src="imagem/Galeria20.jpg" alt="Caminhão moderno"></div>
+    <div class="gallery-item"><img src="imagem/Galeria21.jpg" alt="Caminhão urbano"></div>
+    <div class="gallery-item"><img src="imagem/Galeria22.jpg" alt="Paisagem montanhosa"></div>
+    <div class="gallery-item"><img src="imagem/Galeria23.jpg" alt="Caminhão na chuva"></div>
+    <div class="gallery-item"><img src="imagem/Galeria24.jpg" alt="Detalhe da roda"></div>
+    <div class="gallery-item"><img src="imagem/Galeria25.jpg" alt="Cabine limpa"></div>
+    
+    <!-- Adicione mais imagens aqui -->
+  </main>
+
+  <div style="text-align:center">
+    <a href="index.html" class="voltar">Voltar ao início</a>
+  </div>
+
+  <footer>
+     <p class="mb-0 footer-copyright">
+         Copyright &copy;<script>document.write(new Date().getFullYear());</script>
+         Todos os direitos reservados | Desenvolvido por: CLM Digital Web </a>
+ </p>
+  </footer>
+
+</body>
+</html>
